@@ -1,0 +1,81 @@
+name: README chess
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+concurrency:
+  group: readme-write
+  cancel-in-progress: false
+
+jobs:
+  play:
+    if: vars.CHESS_ENABLED != 'false' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'chess|'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies and engine
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm ci
+          sudo apt-get update -qq && sudo apt-get install -y -qq stockfish
+      - name: List pending issues
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh issue list --state open --limit 30 --json number,title,author > "$RUNNER_TEMP/pending.json"
+      - name: Play pending moves
+        shell: bash
+        env:
+          CHESS_ENGINE: /usr/games/stockfish
+        run: |
+          set -euo pipefail
+          node scripts/chess/play-move.mjs --pending "$RUNNER_TEMP/pending.json" --out "$RUNNER_TEMP/replies"
+      - name: Publish board and state
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state/chess.json assets/chess README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Update README chess game"
+          fi
+          published=false
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              published=true
+              break
+            fi
+          done
+          if [[ "$published" != true ]]; then
+            echo "Could not publish chess state" >&2
+            exit 1
+          fi
+      - name: Reply and close processed issues
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          jq -r '.[] | [.number, .state_reason] | @tsv' "$RUNNER_TEMP/replies/replies.json" > "$RUNNER_TEMP/chess-replies.tsv"
+          while IFS=$'\t' read -r n reason; do
+            [[ "$n" =~ ^[0-9]+$ ]] || exit 1
+            case "$reason" in
+              completed) close_reason="completed" ;;
+              not_planned) close_reason="not planned" ;;
+              *) exit 1 ;;
+            esac
+            gh issue comment "$n" --body-file "$RUNNER_TEMP/replies/$n.md"
+            gh issue close "$n" --reason "$close_reason"
+          done < "$RUNNER_TEMP/chess-replies.tsv"
