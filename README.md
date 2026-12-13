@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="888" alt="Aditya Bidappa. A drafting-sheet banner with a terminal that types whoami, cat now.txt and ./work --honest, while a line below cycles through: cybersecurity researcher, full-stack security builder, zero-trust systems, ML for defensive security.">
+    <img src="assets/hero-light.svg" width="888" alt="Aditya Bidappa M V. A drafting-sheet banner with a terminal that types whoami, cat now.txt and ./work --honest, while a line below cycles through: cybersecurity researcher, full-stack security builder, zero-trust systems, ML for defensive security.">
   </picture>
 </p>
 

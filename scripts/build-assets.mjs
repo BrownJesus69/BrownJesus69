@@ -51,6 +51,7 @@ function hero(th) {
   body.push(kicker.markup);
   body.push(textPath(FONT.bold, "Aditya", 50, 186, 112, { fill: th.ink }).markup);
   body.push(textPath(FONT.bold, "Bidappa", 50, 290, 112, { fill: th.accent }).markup);
+  body.push(textPath(FONT.bold, "M V", 50 + 7 * 67.2 + 16, 290, 44, { fill: th.ink2 }).markup);
 
   // role cycle (4 roles x 4s)
   const roles = ["cybersecurity researcher", "full-stack security builder", "zero-trust systems", "ML for defensive security"];
@@ -125,7 +126,7 @@ ${css.join("\n")}
 }`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="t d">
-<title id="t">Aditya Bidappa, cybersecurity researcher</title>
+<title id="t">Aditya Bidappa M V, cybersecurity researcher</title>
 <desc id="d">Animated drafting-sheet banner. A terminal types: whoami, cat now.txt, ./work --honest. Role cycles through cybersecurity researcher, full-stack security builder, zero-trust systems, ML for defensive security.</desc>
 <defs>
 <pattern id="gm" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="${th.rule}" stroke-width=".6" opacity=".6"/></pattern>
