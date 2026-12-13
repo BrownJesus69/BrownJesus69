@@ -81,6 +81,32 @@ Results are cheap when you only publish the good ones. The receipts:
 I can't leave a board alone. You play White. Stockfish plays Black, kept on a short leash: skill 4 out of 20, a third of a second a move. Click a move, press *Create* on the issue it opens, and a workflow plays it. Win and you're on the board.
 
 <!--CHESS:START-->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/chess/board-dark.svg?v=0">
+  <img src="assets/chess/board-light.svg?v=0" width="420" alt="Chess board. Move 1. White to move.">
+</picture>
+
+<sub>Game 1 · 0 half-moves played · you play White, Stockfish (skill 4/20) plays Black</sub>
+
+</div>
+
+**Your move.** Click one; GitHub opens a pre-filled issue; press *Create*. A workflow plays it and Stockfish answers, usually inside a minute.
+
+<details>
+<summary>All 20 legal moves</summary>
+
+| Piece | Moves |
+|:--|:--|
+| ♙ Pawn | [a3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Ca2a3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [a4](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Ca2a4&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [b3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cb2b3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [b4](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cb2b4&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [c3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cc2c3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [c4](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cc2c4&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [d3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cd2d3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [d4](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cd2d4&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [e3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Ce2e3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [e4](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Ce2e4&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [f3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cf2f3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [f4](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cf2f4&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [g3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cg2g3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [g4](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cg2g4&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [h3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Ch2h3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [h4](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Ch2h4&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) |
+| ♘ Knight | [Na3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cb1a3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [Nc3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cb1c3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [Nf3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cg1f3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) · [Nh3](https://github.com/BrownJesus69/BrownJesus69/issues/new?title=chess%7Cmove%7Cg1h3&body=Just%20press%20Create.%20The%20bot%20reads%20the%20title%2C%20not%20this%20text.) |
+
+</details>
+
+**Record** — visitors 0 · Stockfish 0 · draws 0
+
+**Game so far** — 
 <!--CHESS:END-->
 
 ---
@@ -90,6 +116,37 @@ I can't leave a board alone. You play White. Stockfish plays Black, kept on a sh
 Rebuilt every morning by an Action from public GitHub data. If a number here can't be re-checked, it doesn't go in.
 
 <!--FEED:START-->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/feed/heartbeat-dark.svg?v=20261213">
+  <img src="assets/feed/heartbeat-light.svg?v=20261213" width="880" alt="Public commit activity over the last 12 weeks: 136 commits across 5 repos.">
+</picture>
+
+<sub>Public commits only, last 12 weeks. Most of the interesting work lives in private repos, so this strip undercounts.</sub>
+
+</div>
+
+| Repo | Latest commit | Latest change |
+|:--|:--|:--|
+| [Resume](https://github.com/BrownJesus69/Resume) | today | Add DSU AI Factory internship, TabNet phase detail and missing skills |
+| [rustral-network](https://github.com/BrownJesus69/rustral-network) | yesterday | Record independent GPU re-run and upstream comparison estimate |
+| [integrity-verification-medical-imaging](https://github.com/BrownJesus69/integrity-verification-medical-imaging) | 5 days ago | Record v2 matrix and trust test tables |
+| [WhisprPersonal](https://github.com/BrownJesus69/WhisprPersonal) | 3 weeks ago | start-native: never let a locked log file stop the server |
+| [telegram-food-agent](https://github.com/BrownJesus69/telegram-food-agent) | Oct 7 | docs: refresh stale test counts and CI description in README |
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/feed/bench-dark.svg?v=20261213">
+  <img src="assets/feed/bench-light.svg?v=20261213" width="880" alt="Rustral Network: training throughput, fused CUDA ops off vs on. batch 8 15.0k to 24.5k, batch 16 17.6k to 30.3k, batch 24 2.4k to 33.0k, batch 24 + grad checkpoint 14.1k to 26.2k.">
+</picture>
+
+<sub>Numbers re-checked against the upstream README on 2026-12-13.</sub>
+
+</div>
+
+<sub>Refreshed 2026-12-13 20:37 UTC by a scheduled workflow. Source for every number on this page: public GitHub data and the repos linked above.</sub>
 <!--FEED:END-->
 
 ---
