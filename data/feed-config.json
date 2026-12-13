@@ -1,0 +1,12 @@
+{
+  "user": "BrownJesus69",
+  "excludeRepos": ["BrownJesus69"],
+  "maxRows": 6,
+  "weeks": 12,
+  "ignoreMessagePatterns": [
+    "^Update resume\\.pdf",
+    "^Merge (branch|pull request)",
+    "^\\[bot\\]"
+  ],
+  "headlineMaxChars": 72
+}

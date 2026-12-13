@@ -1,0 +1,13 @@
+{
+  "rev": 0,
+  "gameNumber": 1,
+  "status": "playing",
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "moves": [],
+  "san": [],
+  "lastMove": null,
+  "engine": { "name": "Stockfish", "skill": 4, "movetimeMs": 300 },
+  "record": { "visitors": 0, "engine": 0, "draws": 0 },
+  "players": {},
+  "history": []
+}

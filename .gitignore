@@ -1,0 +1,4 @@
+node_modules/
+plans/out/
+.DS_Store
+*.log

@@ -1,0 +1,39 @@
+{
+  "title": "Rustral Network: training throughput, fused CUDA ops off vs on",
+  "subtitle": "64M model · seq 340 · bf16 · RTX 4080 Laptop 12 GB · tok/s at step 40",
+  "source": {
+    "repo": "BrownJesus69/rustral-network",
+    "url": "https://github.com/BrownJesus69/rustral-network/blob/main/README.md",
+    "raw": "https://raw.githubusercontent.com/BrownJesus69/rustral-network/main/README.md"
+  },
+  "unit": "k tok/s",
+  "series": [
+    { "id": "off", "label": "fused ops off" },
+    { "id": "on", "label": "fused ops on" }
+  ],
+  "groups": [
+    { "label": "batch 8", "off": 15.0, "on": 24.5, "expect": "15.0k -> 24.5k" },
+    { "label": "batch 16", "off": 17.6, "on": 30.3, "expect": "17.6k -> 30.3k" },
+    {
+      "label": "batch 24",
+      "off": 2.4,
+      "on": 33.0,
+      "onRange": [32, 34],
+      "offNote": "VRAM cliff",
+      "expect": "~2.4k (VRAM cliff) -> 32-34k"
+    },
+    {
+      "label": "batch 24 + grad checkpoint",
+      "off": 14.1,
+      "on": 26.2,
+      "expect": "14.1k (fused off) / 26.2k (fused on)"
+    }
+  ],
+  "caveats": [
+    { "text": "laptop-GPU noise about 5-10%", "expect": "laptop-GPU noise about 5-10%" },
+    {
+      "text": "vs original PyTorch: probably 0.5-0.8x on matched hardware (estimate, not measured)",
+      "expect": "0.5-0.8x"
+    }
+  ]
+}
