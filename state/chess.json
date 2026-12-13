@@ -1,36 +1,13 @@
 {
-  "rev": 1,
+  "rev": 0,
   "gameNumber": 1,
   "status": "playing",
-  "fen": "rnbqkbnr/pp1ppppp/2p5/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
-  "moves": [
-    "e2e4",
-    "c7c6"
-  ],
-  "san": [
-    "e4",
-    "c6"
-  ],
-  "lastMove": {
-    "from": "c7",
-    "to": "c6",
-    "by": "engine"
-  },
-  "engine": {
-    "name": "Stockfish",
-    "skill": 4,
-    "movetimeMs": 300
-  },
-  "record": {
-    "visitors": 0,
-    "engine": 0,
-    "draws": 0
-  },
-  "players": {
-    "BrownJesus69": {
-      "moves": 1,
-      "lastMoveAt": "2026-12-13T20:40:00.794Z"
-    }
-  },
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "moves": [],
+  "san": [],
+  "lastMove": null,
+  "engine": { "name": "Stockfish", "skill": 4, "movetimeMs": 300 },
+  "record": { "visitors": 0, "engine": 0, "draws": 0 },
+  "players": {},
   "history": []
 }
