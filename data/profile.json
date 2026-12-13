@@ -1,11 +1,35 @@
 {
   "roles": [
-    { "id": "security-engineer", "title": "Security Engineer", "blurb": "Standards turned into tools: zero-trust scorer, injection classifier, network auditor." },
-    { "id": "penetration-tester", "title": "Penetration Tester", "blurb": "Authorised web and API testing. 16 findings, 2 critical, each validated." },
-    { "id": "security-researcher", "title": "Security Researcher", "blurb": "Four papers: zero trust, IoMT security, deepfakes, DDoS baselines." },
-    { "id": "machine-learning-engineer", "title": "ML Engineer", "blurb": "Calibrated models and held-out numbers I am willing to defend." },
-    { "id": "back-end-developer", "title": "Back-End Developer", "blurb": "FastAPI, Express, PostgreSQL, JWT auth and typed validation." },
-    { "id": "ai-application-engineer", "title": "AI Application Engineer", "blurb": "LLM apps, local model stacks, and agents that get evaluated." }
+    {
+      "id": "security-engineer",
+      "title": "Security Engineer",
+      "blurb": "Standards turned into tools: zero-trust scorer, injection classifier, network auditor."
+    },
+    {
+      "id": "penetration-tester",
+      "title": "Penetration Tester",
+      "blurb": "Authorised web and API testing. 16 findings, 2 critical, each validated."
+    },
+    {
+      "id": "security-researcher",
+      "title": "Security Researcher",
+      "blurb": "Four papers: zero trust, IoMT security, deepfakes, DDoS baselines."
+    },
+    {
+      "id": "machine-learning-engineer",
+      "title": "ML Engineer",
+      "blurb": "Calibrated models and held-out numbers I am willing to defend."
+    },
+    {
+      "id": "back-end-developer",
+      "title": "Back-End Developer",
+      "blurb": "FastAPI, Express, PostgreSQL, JWT auth and typed validation."
+    },
+    {
+      "id": "ai-application-engineer",
+      "title": "AI Application Engineer",
+      "blurb": "LLM apps, local model stacks, and agents that get evaluated."
+    }
   ],
   "cases": [
     {
@@ -14,25 +38,64 @@
       "visibility": "public",
       "title": "Rustral Network",
       "tagline": "MiniMind rewritten in pure Rust: train a small LLM from scratch on CPU or CUDA.",
-      "stats": [["24.5k", "tok/s, was 15.0k"], ["5e-6", "vs PyTorch logits"], ["71", "CPU tests passing"]],
+      "stats": [
+        [
+          "24.5k",
+          "tok/s, was 15.0k"
+        ],
+        [
+          "5e-6",
+          "vs PyTorch logits"
+        ],
+        [
+          "71",
+          "CPU tests passing"
+        ]
+      ],
       "caveat": "No real-scale training run yet; the speed comparison upstream is an estimate."
     },
     {
       "id": "promptguard",
       "repo": "promptguard",
-      "visibility": "opening",
+      "visibility": "private",
       "title": "PromptGuard",
       "tagline": "Prompt-injection risk scorer. FastAPI and XGBoost behind a React review dashboard.",
-      "stats": [["87.08%", "accuracy"], ["95%", "precision"], ["85%", "injection recall"]],
+      "stats": [
+        [
+          "87.08%",
+          "accuracy"
+        ],
+        [
+          "95%",
+          "precision"
+        ],
+        [
+          "85%",
+          "injection recall"
+        ]
+      ],
       "caveat": "TF-IDF baseline; synthetic training prompts come from a local 1.5B model."
     },
     {
       "id": "pki",
       "repo": "risk-aware-pki-zero-trust",
-      "visibility": "opening",
+      "visibility": "private",
       "title": "Risk-Aware PKI",
       "tagline": "Zero Trust access decisions from certificate evidence plus behaviour: allow, step up, deny.",
-      "stats": [["0.873", "held-out macro F1"], ["441k", "test sessions"], ["9", "public datasets"]],
+      "stats": [
+        [
+          "0.873",
+          "held-out macro F1"
+        ],
+        [
+          "441k",
+          "test sessions"
+        ],
+        [
+          "9",
+          "public datasets"
+        ]
+      ],
       "caveat": "PKI results are simulated, and a data source it has never seen is almost invisible to it."
     },
     {
@@ -41,7 +104,20 @@
       "visibility": "public",
       "title": "SME-ZT",
       "tagline": "Zero Trust maturity scoring for small companies, shipped as a CLI and a paper.",
-      "stats": [["5x5", "pillars by levels"], ["3", "breach studies"], ["L1 cap", "no over-scoring"]],
+      "stats": [
+        [
+          "5x5",
+          "pillars by levels"
+        ],
+        [
+          "3",
+          "breach studies"
+        ],
+        [
+          "L1 cap",
+          "no over-scoring"
+        ]
+      ],
       "caveat": "Validated on documented breach studies, not on live organisations."
     },
     {
@@ -50,7 +126,20 @@
       "visibility": "public",
       "title": "AgentFed-IDS++",
       "tagline": "Federated intrusion detection with Byzantine-robust aggregation and trust scoring.",
-      "stats": [["6", "IDS datasets"], ["4x4", "attacks x methods"], ["5", "seeds per result"]],
+      "stats": [
+        [
+          "6",
+          "IDS datasets"
+        ],
+        [
+          "4x4",
+          "attacks x methods"
+        ],
+        [
+          "5",
+          "seeds per result"
+        ]
+      ],
       "caveat": "Collusion-attack detection is still an open problem here, and the write-up says so."
     },
     {
@@ -59,7 +148,20 @@
       "visibility": "public",
       "title": "Imaging Integrity",
       "tagline": "Tamper localisation for CT and MRI that keeps four questions apart instead of one bit.",
-      "stats": [["4", "separate verdicts"], ["Ed25519", "signed manifests"], ["0", "pixels changed"]],
+      "stats": [
+        [
+          "4",
+          "separate verdicts"
+        ],
+        [
+          "Ed25519",
+          "signed manifests"
+        ],
+        [
+          "0",
+          "pixels changed"
+        ]
+      ],
       "caveat": "Research prototype. Not for clinical use."
     }
   ]
