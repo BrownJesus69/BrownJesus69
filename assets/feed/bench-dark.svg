@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 422" width="880" height="422" role="img">
+<title>Rustral Network: training throughput, fused CUDA ops off vs on. batch 8 15.0k to 24.5k, batch 16 17.6k to 30.3k, batch 24 2.4k to 33.0k, batch 24 + grad checkpoint 14.1k to 26.2k.</title>
+<rect x="0.5" y="0.5" width="879" height="421" rx="6" fill="#0e1d30" stroke="#24405c" stroke-width="1"/>
+<text x="40" y="34" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-weight="600" font-size="17" fill="#e6eef7">Rustral Network: training throughput, fused CUDA ops off vs on</text>
+<text x="40" y="54" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="11.5" fill="#8aa2bb">64M model · seq 340 · bf16 · RTX 4080 Laptop 12 GB · tok/s at step 40</text>
+<rect x="700" y="18" width="12" height="12" fill="#38597a"/>
+<text x="718" y="28" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="12" fill="#b7c7d9">fused ops off</text>
+<rect x="700" y="38" width="12" height="12" fill="#ff8a4c"/>
+<text x="718" y="48" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="12" fill="#b7c7d9">fused ops on</text>
+<line x1="210" y1="98" x2="210" y2="320" stroke="#24405c" stroke-width="1"/>
+<line x1="365.56" y1="98" x2="365.56" y2="320" stroke="#24405c" stroke-width="1"/>
+<text x="365.56" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="10" fill="#8aa2bb">10k</text>
+<line x1="521.11" y1="98" x2="521.11" y2="320" stroke="#24405c" stroke-width="1"/>
+<text x="521.11" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="10" fill="#8aa2bb">20k</text>
+<line x1="676.67" y1="98" x2="676.67" y2="320" stroke="#24405c" stroke-width="1"/>
+<text x="676.67" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="10" fill="#8aa2bb">30k</text>
+<text x="40" y="125" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="13" fill="#b7c7d9">batch 8</text>
+<rect x="210" y="100" width="233.33" height="18" fill="#38597a"/>
+<text x="451.33" y="113" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" fill="#e6eef7">15.0k off</text>
+<rect x="210" y="124" width="381.11" height="18" fill="#ff8a4c"/>
+<text x="599.11" y="137" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" fill="#e6eef7">24.5k on</text>
+<text x="40" y="183" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="13" fill="#b7c7d9">batch 16</text>
+<rect x="210" y="158" width="273.78" height="18" fill="#38597a"/>
+<text x="491.78" y="171" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" fill="#e6eef7">17.6k off</text>
+<rect x="210" y="182" width="471.33" height="18" fill="#ff8a4c"/>
+<text x="689.33" y="195" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" fill="#e6eef7">30.3k on</text>
+<text x="40" y="241" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="13" fill="#b7c7d9">batch 24</text>
+<rect x="210" y="216" width="37.33" height="18" fill="#38597a"/>
+<text x="255.33" y="229" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" fill="#e6eef7">2.4k off</text>
+<text x="322.93" y="229" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="10.5" fill="#ff8a4c">VRAM cliff</text>
+<rect x="210" y="240" width="513.33" height="18" fill="#ff8a4c"/>
+<line x1="707.78" y1="249" x2="738.89" y2="249" stroke="#e6eef7" stroke-width="1.5"/>
+<line x1="707.78" y1="244" x2="707.78" y2="254" stroke="#e6eef7" stroke-width="1.5"/>
+<line x1="738.89" y1="244" x2="738.89" y2="254" stroke="#e6eef7" stroke-width="1.5"/>
+<text x="746.89" y="253" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" fill="#e6eef7">32–34k on</text>
+<text x="40" y="299" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="13" fill="#b7c7d9">batch 24 + grad checkpoint</text>
+<rect x="210" y="274" width="219.33" height="18" fill="#38597a"/>
+<text x="437.33" y="287" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" fill="#e6eef7">14.1k off</text>
+<rect x="210" y="298" width="407.56" height="18" fill="#ff8a4c"/>
+<text x="625.56" y="311" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" fill="#e6eef7">26.2k on</text>
+<text x="40" y="344" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="12" fill="#8aa2bb">· laptop-GPU noise about 5-10%</text>
+<text x="40" y="362" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="12" fill="#8aa2bb">· vs original PyTorch: probably 0.5-0.8x on matched hardware (estimate, not measured)</text>
+<text x="40" y="380" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="12" fill="#8aa2bb">Numbers re-checked against the upstream README on 2026-12-14.</text>
+</svg>
