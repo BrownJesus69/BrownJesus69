@@ -1,0 +1,60 @@
+name: feed
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/feed/**"
+      - "data/**"
+      - "lib/**"
+      - ".github/workflows/feed.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-write
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - name: Regenerate feed and commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          code=0
+          node scripts/feed/feed.mjs || code=$?
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/feed
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Refresh activity feed"
+            pushed=0
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                pushed=1
+                break
+              fi
+              echo "push attempt ${attempt} failed"
+            done
+            if [ "$pushed" -ne 1 ]; then
+              echo "could not push after 3 attempts"
+              exit 1
+            fi
+          fi
+          exit "$code"
