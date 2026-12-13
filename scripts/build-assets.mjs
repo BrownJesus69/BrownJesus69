@@ -210,13 +210,13 @@ const picture = (rel, name, width, alt) =>
 
 function renderSwitch() {
   const tiles = profile.roles.map((r) =>
-    `<a href="${SITE}?role=${r.id}">${picture("roles", r.id, 288, `${r.title}. ${r.blurb} Opens the résumé tailored for this role.`)}</a>`);
+    `<a href="${SITE}?role=${r.id}">${picture("roles", r.id, 280, `${r.title}. ${r.blurb} Opens the résumé tailored for this role.`)}</a>`);
   return `<p align="center">\n${tiles.join("\n")}\n</p>`;
 }
 
 function renderCases() {
   const cards = profile.cases.map((c) => {
-    const img = picture("cases", c.id, 436, `${c.title}: ${c.tagline} ${c.stats.map(([n, l]) => `${n} ${l}`).join(", ")}. Caveat: ${c.caveat}`);
+    const img = picture("cases", c.id, 424, `${c.title}: ${c.tagline} ${c.stats.map(([n, l]) => `${n} ${l}`).join(", ")}. Caveat: ${c.caveat}`);
     return c.visibility === "public" ? `<a href="https://github.com/${OWNER}/${c.repo}">${img}</a>` : img;
   });
   return `<p align="center">\n${cards.join("\n")}\n</p>`;

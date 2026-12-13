@@ -205,7 +205,7 @@ ${rows.join("\n")}
 
 **Record** — visitors ${state.record.visitors} · Stockfish ${state.record.engine} · draws ${state.record.draws}${lastLine}
 
-**Game so far** — ${start ? "… " : ""}${gameMoves.join(" ")}${regulars.length ? `\n\n**Regulars** — ${regulars.join(" · ")}` : ""}`;
+**Game so far** — ${gameMoves.length ? `${start ? "… " : ""}${gameMoves.join(" ")}` : "no moves yet, so the opening is yours"}${regulars.length ? `\n\n**Regulars** — ${regulars.join(" · ")}` : ""}`;
 }
 
 export function renderReadme(text, state, options) {
