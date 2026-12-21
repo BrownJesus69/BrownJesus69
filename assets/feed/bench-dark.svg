@@ -40,5 +40,5 @@
 <text x="625.56" y="311" font-family="ui-monospace, SFMono-Regular, &apos;Cascadia Mono&apos;, Menlo, Consolas, &apos;Liberation Mono&apos;, monospace" font-size="12" fill="#e6eef7">26.2k on</text>
 <text x="40" y="344" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="12" fill="#8aa2bb">· laptop-GPU noise about 5-10%</text>
 <text x="40" y="362" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="12" fill="#8aa2bb">· vs original PyTorch: probably 0.5-0.8x on matched hardware (estimate, not measured)</text>
-<text x="40" y="380" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="12" fill="#8aa2bb">Numbers re-checked against the upstream README on 2026-12-20.</text>
+<text x="40" y="380" font-family="system-ui, -apple-system, &apos;Segoe UI&apos;, Roboto, &apos;Helvetica Neue&apos;, Arial, sans-serif" font-size="12" fill="#8aa2bb">Numbers re-checked against the upstream README on 2026-12-21.</text>
 </svg>
