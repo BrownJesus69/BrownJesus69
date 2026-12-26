@@ -119,8 +119,8 @@ Rebuilt every morning by an Action from public GitHub data. If a number here can
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/feed/heartbeat-dark.svg?v=20261225">
-  <img src="assets/feed/heartbeat-light.svg?v=20261225" width="880" alt="Public commit activity over the last 12 weeks: 96 commits across 4 repos.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/feed/heartbeat-dark.svg?v=20261226">
+  <img src="assets/feed/heartbeat-light.svg?v=20261226" width="880" alt="Public commit activity over the last 12 weeks: 96 commits across 4 repos.">
 </picture>
 
 <sub>Public commits only, last 12 weeks. Most of the interesting work lives in private repos, so this strip undercounts.</sub>
@@ -129,23 +129,23 @@ Rebuilt every morning by an Action from public GitHub data. If a number here can
 
 | Repo | Latest commit | Latest change |
 |:--|:--|:--|
-| [rustral-network](https://github.com/BrownJesus69/rustral-network) | 12 days ago | CI: use actions/checkout@v5 \(Node 24\) |
-| [Resume](https://github.com/BrownJesus69/Resume) | 12 days ago | Remove the PromptGuard repo link: the repo is private, so the link was… |
+| [rustral-network](https://github.com/BrownJesus69/rustral-network) | 13 days ago | CI: use actions/checkout@v5 \(Node 24\) |
+| [Resume](https://github.com/BrownJesus69/Resume) | 13 days ago | Remove the PromptGuard repo link: the repo is private, so the link was… |
 | [integrity-verification-medical-imaging](https://github.com/BrownJesus69/integrity-verification-medical-imaging) | 2 weeks ago | Record v2 matrix and trust test tables |
 | [telegram-food-agent](https://github.com/BrownJesus69/telegram-food-agent) | Oct 7 | docs: refresh stale test counts and CI description in README |
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/feed/bench-dark.svg?v=20261225">
-  <img src="assets/feed/bench-light.svg?v=20261225" width="880" alt="Rustral Network: training throughput, fused CUDA ops off vs on. batch 8 15.0k to 24.5k, batch 16 17.6k to 30.3k, batch 24 2.4k to 33.0k, batch 24 + grad checkpoint 14.1k to 26.2k.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/feed/bench-dark.svg?v=20261226">
+  <img src="assets/feed/bench-light.svg?v=20261226" width="880" alt="Rustral Network: training throughput, fused CUDA ops off vs on. batch 8 15.0k to 24.5k, batch 16 17.6k to 30.3k, batch 24 2.4k to 33.0k, batch 24 + grad checkpoint 14.1k to 26.2k.">
 </picture>
 
-<sub>Numbers re-checked against the upstream README on 2026-12-25.</sub>
+<sub>Numbers re-checked against the upstream README on 2026-12-26.</sub>
 
 </div>
 
-<sub>Refreshed 2026-12-25 12:19 UTC by a scheduled workflow. Source for every number on this page: public GitHub data and the repos linked above.</sub>
+<sub>Refreshed 2026-12-26 11:45 UTC by a scheduled workflow. Source for every number on this page: public GitHub data and the repos linked above.</sub>
 <!--FEED:END-->
 
 ---
